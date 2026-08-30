@@ -13,17 +13,29 @@ College Business School (September 2025).
 
 ---
 
+![Outer London property distributions](images/distribution-dashboard.png)
+
 ## Headline findings
 
 - **Momentum (borough level, 7–9 months):** Hillingdon, Redbridge and Richmond
   upon Thames show the clearest sustained gains in median and rolling-median
   price.
 - **Momentum (postcode level, 3–4 months):** SW20, CR2 and E17 stand out.
+
+![Borough top movers by weighted average rolling median change](images/borough-top-movers.png)
+
+Ranking by rolling change alone is misleading — several boroughs rank highly on
+a single sharp month while being flat over the longer run. Cross-checking
+against the full trend series is what separates real momentum from noise:
+
+![Median price trend by borough](images/borough-trends.png)
 - **Value:** the model found essentially nothing mispriced. Most boroughs read
   as slightly *overvalued*; SW20 and E15 showed residuals of only −1% to −3%,
   which is well inside the model's error (MAPE ≈ 19%). **These are watchlist
   items, not buy signals** — a point worth stating plainly rather than
   presenting a weak signal as a result.
+
+![Value signal, median residual percentage by postcode](images/value-signal-residuals.png)
 - **Market structure:** 1–3 bed / 1–2 bath flats dominate the listings and are
   therefore the deepest, most reliable segment to analyse or transact in.
 - **Refurbishment:** bedrooms correlate strongly with price, bathrooms much less
